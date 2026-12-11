@@ -1,0 +1,2 @@
+crear una funcion para guardar y cargar del localstorage
+Tambien hay que hacer funcionar el formulario de creacion de libros

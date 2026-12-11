@@ -1,0 +1,6 @@
+
+ crear en el nuevo main.ts una barra buscadora que permita buscar al presionar enter, o con el boton
+V1: Mostramos el resultado en una lista
+V2: Mostramos el resultado en una tabla
+V3: Se realizara la busquedad cada vez que escribamos o borremos una letra
+

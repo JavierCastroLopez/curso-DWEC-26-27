@@ -1,0 +1,92 @@
+/* limpio todo mi estilo */
+
+
+/* limpio la lista dinamica ul */
+
+#products ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.card-price {
+  font-weight: bold;
+  color: #2e7d3f;
+  border-color: #bbb;
+}
+
+.card-agotado {
+  background: #f5f5f5;
+  color: #ff0000;
+  border-color: #a4a4a4;
+}
+
+.card-agotado .card-price {
+  border-radius: 15px;
+}
+
+.total-price {
+  color: #6666ff;
+  font-weight: bold;
+}
+
+input {
+  padding: 6px 10px;
+  font-size: 1rem;
+  margin-right: 8px;
+}
+
+button {
+  padding: 6px 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.results-list {
+  padding: 0;
+  margin: 8px 0 0 0;
+  list-style: none;
+  max-width: 400px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.results-list li {
+  padding: 8px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.results-list li:last-child {
+  border-bottom: none;
+}
+
+.results-table {
+  border-collapse: collapse;
+  max-width: 400px;
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.results-table th,
+.results-table td {
+  border: 1px solid #ddd;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+.results-table th {
+  background: #f5f5f5;
+}

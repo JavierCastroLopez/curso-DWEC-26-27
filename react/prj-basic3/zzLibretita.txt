@@ -1,0 +1,4 @@
+Tengo que averiguar en react19
+
+Un formulario con un boton
+Al pulsarlo, que me salga en la consola (clg). O, si yo pongo algo en el input, me muestra ese texto
