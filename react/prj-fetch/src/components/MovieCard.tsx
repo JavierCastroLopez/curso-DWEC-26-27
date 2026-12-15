@@ -17,7 +17,7 @@ function MovieCard({ movie, onSelect, onDelete }: MovieCardProp) {
         <img
           src={`${API_URL}${movie.poster_path}`}
           alt={movie.title}
-          className="w-full h-120 object-cover rounded-md"
+          className="w-full h-80 object-cover rounded-md"
           loading="lazy"
         />
         <div>
