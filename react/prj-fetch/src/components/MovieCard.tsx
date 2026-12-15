@@ -8,30 +8,33 @@ type MovieCardProp = {
 };
 function MovieCard({ movie, onSelect, onDelete }: MovieCardProp) {
   return (
-    <li>
-      <button onClick={() => onSelect(movie.id)}>
+    <li className="bg-white border border-slate-200 rounded-lg p-3 shadow-sm hover:shadow-md transition-shadow">
+      <button
+        type="button"
+        onClick={() => onSelect(movie.id)}
+        className="w-full mb-3"
+      >
         <img
           src={`${API_URL}${movie.poster_path}`}
-          alt="Pelis"
-          width={300}
-          height={400}
+          alt={movie.title}
+          className="w-full h-48 object-cover rounded-md"
+          loading="lazy"
         />
         <div>
-          <h3> {movie.title}</h3>
-          <p>
-            {movie.release_date.slice(0, 4)} -- {movie.vote_average.toFixed(1)}
+          <h3 className="font-semibold text-slate-900 line-clamp-1">{movie.title}</h3>
+          <p className="text-xs text-slate-500 mt-1">
+            {movie.release_date.slice(0, 4)} — {movie.vote_average.toFixed(1)}
           </p>
         </div>
       </button>
-      <div>
-        <button
-          type="button"
-          onClick={() => onDelete(movie.id)}
-          aria-label={`Eliminar ${movie.title} de la lista`}
-        >
-          Eliminar
-        </button>
-      </div>
+      <button
+        type="button"
+        onClick={() => onDelete(movie.id)}
+        aria-label={`Eliminar ${movie.title} de la lista`}
+        className="text-xs text-red-600 hover:text-red-800 hover:underline"
+      >
+        Eliminar
+      </button>
     </li>
   );
 }

@@ -37,10 +37,14 @@ function App() {
     setMovies((moviesPrev) => moviesPrev.filter((movie) => movie.id !== id));
   }
   return (
-    <div>
-      <main>
-        <h1>Cartelera</h1>
-        {loading && <PacmanLoader color="#f59e0b" />}
+    <div className="min-h-screen bg-slate-50 p-4 md:p-8">
+      <main className="max-w-4xl mx-auto">
+        <h1 className="text-3xl font-bold text-slate-900 mb-6">Cartelera</h1>
+        {loading && (
+          <div className="flex justify-center my-8">
+            <PacmanLoader color="#f59e0b" />
+          </div>
+        )}
         {!loading &&
           !error &&
           (selectedId === null ? (
